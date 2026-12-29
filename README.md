@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة stream_zip للغة APL
 
 مكتبة stream_zip للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stream_zip`.
